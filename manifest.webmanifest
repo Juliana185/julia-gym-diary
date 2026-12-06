@@ -1,0 +1,27 @@
+
+{
+  "id": "/julia-gym-diary/",
+  "name": "Julia Gym Diary",
+  "short_name": "Julia Gym",
+  "lang": "ru",
+  "start_url": "/julia-gym-diary/",
+  "scope": "/julia-gym-diary/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff4f8",
+  "theme_color": "#fff4f8",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
