@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'julia-gym-v7'
+const CACHE_NAME = 'julia-gym-v8'
 const BASE = self.registration.scope
 
 const ICON_ASSETS = [
