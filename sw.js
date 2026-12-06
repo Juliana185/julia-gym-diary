@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'julia-gym-v3'
+const CACHE_NAME = 'julia-gym-v4'
 const BASE = self.registration.scope
 
 self.addEventListener('install', event => {
