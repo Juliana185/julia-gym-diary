@@ -1,6 +1,45 @@
 
-const CACHE_NAME = 'julia-gym-v5'
+const CACHE_NAME = 'julia-gym-v6'
 const BASE = self.registration.scope
+
+const ICON_ASSETS = [
+  "app-icons/original.webmanifest",
+  "app-icons/original-180.png",
+  "app-icons/original-192.png",
+  "app-icons/original-512.png",
+  "app-icons/crystal.webmanifest",
+  "app-icons/crystal-180.png",
+  "app-icons/crystal-192.png",
+  "app-icons/crystal-512.png",
+  "app-icons/teddy.webmanifest",
+  "app-icons/teddy-180.png",
+  "app-icons/teddy-192.png",
+  "app-icons/teddy-512.png",
+  "app-icons/holographic.webmanifest",
+  "app-icons/holographic-180.png",
+  "app-icons/holographic-192.png",
+  "app-icons/holographic-512.png",
+  "app-icons/cyber.webmanifest",
+  "app-icons/cyber-180.png",
+  "app-icons/cyber-192.png",
+  "app-icons/cyber-512.png",
+  "app-icons/sunset.webmanifest",
+  "app-icons/sunset-180.png",
+  "app-icons/sunset-192.png",
+  "app-icons/sunset-512.png",
+  "app-icons/matcha.webmanifest",
+  "app-icons/matcha-180.png",
+  "app-icons/matcha-192.png",
+  "app-icons/matcha-512.png",
+  "app-icons/neon.webmanifest",
+  "app-icons/neon-180.png",
+  "app-icons/neon-192.png",
+  "app-icons/neon-512.png",
+  "app-icons/rainbow.webmanifest",
+  "app-icons/rainbow-180.png",
+  "app-icons/rainbow-192.png",
+  "app-icons/rainbow-512.png"
+].map(file => new URL(file, BASE).href)
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
@@ -38,7 +77,8 @@ self.addEventListener('install', event => {
         BASE + 'icon-180.png',
         BASE + 'icon-192.png',
         BASE + 'icon-512.png',
-        BASE + 'manifest.webmanifest'
+        BASE + 'manifest.webmanifest',
+        ...ICON_ASSETS
       ])
     ])
 

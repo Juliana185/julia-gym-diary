@@ -1,8 +1,7 @@
-
 {
   "id": "/julia-gym-diary/",
-  "name": "Julia Gym Diary",
-  "short_name": "Julia Gym",
+  "name": "Forma",
+  "short_name": "Forma",
   "lang": "ru",
   "start_url": "/julia-gym-diary/",
   "scope": "/julia-gym-diary/",
@@ -23,5 +22,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "Персональный дневник тренировок"
 }

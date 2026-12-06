@@ -1,0 +1,27 @@
+{
+  "id": "/julia-gym-diary/",
+  "name": "Forma",
+  "short_name": "Forma",
+  "lang": "ru",
+  "start_url": "/julia-gym-diary/",
+  "scope": "/julia-gym-diary/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fff4f8",
+  "theme_color": "#fff4f8",
+  "icons": [
+    {
+      "src": "./crystal-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./crystal-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "description": "Персональный дневник тренировок"
+}
